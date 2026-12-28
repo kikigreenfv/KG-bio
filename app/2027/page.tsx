@@ -506,10 +506,27 @@ export default function Bio() {
             </div>
           </FadeUp>
 
-          {/* PROMPTS */}
+          {/* EXPLORING */}
           <FadeUp>
             <div className="section-header">
               <span className="section-number">03</span>
+              <span className="section-title">A Future Worth Building</span>
+              <div className="section-line" />
+            </div>
+            <div className="commitment">
+              <p>
+                A creative exploration of the future we actually want to live in. An invitation to exercise our imaginations, envision everyday life 20 years from now and consider what it will take to make that future a reality.
+              </p>
+            </div>
+            <div className="connect">
+              <a href="https://www.ourfutureworthbuilding.com/" target="_blank" rel="noopener noreferrer">ourfutureworthbuilding.com</a>
+            </div>
+          </FadeUp>
+
+          {/* PROMPTS */}
+          <FadeUp>
+            <div className="section-header">
+              <span className="section-number">04</span>
               <span className="section-title">The Short Story</span>
               <div className="section-line" />
             </div>
@@ -526,7 +543,7 @@ export default function Bio() {
           {/* PERSONAL */}
           <FadeUp>
             <div className="section-header">
-              <span className="section-number">04</span>
+              <span className="section-number">05</span>
               <span className="section-title">Also</span>
               <div className="section-line" />
             </div>
@@ -535,14 +552,6 @@ export default function Bio() {
               <p>Art, drawing, journaling, fashion. Someday, more of this.</p>
               <p>Ideal day: outside, moving, a long unfolding conversation.</p>
               <p>My heart lives in San Francisco.</p>
-            </div>
-            <div className="commitment" style={{marginTop: '2rem'}}>
-              <p>
-                <em>A Future Worth Building.</em> A creative exploration of the future we actually want to live in. An invitation to exercise our imaginations, envision everyday life 20 years from now and consider what it will take to make that future a reality.
-              </p>
-            </div>
-            <div className="connect">
-              <a href="https://www.ourfutureworthbuilding.com/" target="_blank" rel="noopener noreferrer">ourfutureworthbuilding.com</a>
             </div>
           </FadeUp>
 
