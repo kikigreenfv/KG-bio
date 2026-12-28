@@ -75,20 +75,9 @@
   --sidebar-ring: oklch(0.439 0 0);
 }
 
-/* 2027 refresh palette, used only under /2027 */
-@theme {
-  --color-paper: #efe9e1;
-  --color-sand: #e6ded3;
-  --color-stone: #d9d0c4;
-  --color-ink: #141111;
-  --color-wine: #301111;
-}
-
 @theme inline {
   --font-sans: 'Geist', 'Geist Fallback';
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';
-  --font-serif: var(--font-kg-serif), 'Cormorant Garamond', Georgia, serif;
-  --font-label: var(--font-kg-sans), 'Inter', system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -136,17 +125,3 @@
   }
 }
 
-/* 2027 refresh: motion and texture, scoped to .kg27 */
-.kg27 .kg-grain {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 200px 200px;
-}
-.kg27 ::selection { background: var(--color-wine); color: var(--color-paper); }
-.kg27 .kg-reveal { opacity: 0; transform: translateY(24px); transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1); }
-.kg27 .kg-reveal[data-visible="true"] { opacity: 1; transform: none; }
-.kg27 [data-belief] { transition: opacity 0.7s ease, color 0.7s ease; }
-.kg27 [data-beliefs-ready="true"] [data-belief][data-active="false"] { opacity: 0.28; }
-@media (prefers-reduced-motion: reduce) {
-  .kg27 .kg-reveal { opacity: 1; transform: none; transition: none; }
-  .kg27 [data-beliefs-ready="true"] [data-belief][data-active="false"] { opacity: 1; }
-}
