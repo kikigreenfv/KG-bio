@@ -498,35 +498,22 @@ export default function Bio() {
               <p>
                 I take the responsibility of being someone's partner seriously. And I genuinely love the work.
               </p>
+              <p>
+                <em>A Future Worth Building.</em> A creative exploration of the future we actually want to live in. An invitation to exercise our imaginations, envision everyday life 20 years from now and consider what it will take to make that future a reality.
+              </p>
             </div>
             <div className="connect">
               {links.map(({ label, href }) => (
                 <a key={label} href={href} target="_blank" rel="noopener noreferrer">{label}</a>
               ))}
-            </div>
-          </FadeUp>
-
-          {/* EXPLORING */}
-          <FadeUp>
-            <div className="section-header">
-              <span className="section-number">03</span>
-              <span className="section-title">A Future Worth Building</span>
-              <div className="section-line" />
-            </div>
-            <div className="commitment">
-              <p>
-                A creative exploration of the future we actually want to live in. An invitation to exercise our imaginations, envision everyday life 20 years from now and consider what it will take to make that future a reality.
-              </p>
-            </div>
-            <div className="connect">
-              <a href="https://www.ourfutureworthbuilding.com/" target="_blank" rel="noopener noreferrer">ourfutureworthbuilding.com</a>
+              <a href="https://www.ourfutureworthbuilding.com/" target="_blank" rel="noopener noreferrer">A Future Worth Building</a>
             </div>
           </FadeUp>
 
           {/* PROMPTS */}
           <FadeUp>
             <div className="section-header">
-              <span className="section-number">04</span>
+              <span className="section-number">03</span>
               <span className="section-title">The Short Story</span>
               <div className="section-line" />
             </div>
@@ -543,7 +530,7 @@ export default function Bio() {
           {/* PERSONAL */}
           <FadeUp>
             <div className="section-header">
-              <span className="section-number">05</span>
+              <span className="section-number">04</span>
               <span className="section-title">Also</span>
               <div className="section-line" />
             </div>
