@@ -499,14 +499,20 @@ export default function Bio() {
                 I take the responsibility of being someone's partner seriously. And I genuinely love the work.
               </p>
               <p>
-                <em>A Future Worth Building.</em> A creative exploration of the future we actually want to live in. An invitation to exercise our imaginations, envision everyday life 20 years from now and consider what it will take to make that future a reality.
+                <a
+                  href="https://www.ourfutureworthbuilding.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: 'inherit', textDecoration: 'underline', textDecorationThickness: '1px', textUnderlineOffset: '0.2em' }}
+                >
+                  <em>A Future Worth Building.</em>
+                </a>{' '}A creative exploration of the future we actually want to live in. An invitation to exercise our imaginations, envision everyday life 20 years from now and consider what it will take to make that future a reality.
               </p>
             </div>
             <div className="connect">
               {links.map(({ label, href }) => (
                 <a key={label} href={href} target="_blank" rel="noopener noreferrer">{label}</a>
               ))}
-              <a href="https://www.ourfutureworthbuilding.com/" target="_blank" rel="noopener noreferrer">A Future Worth Building</a>
             </div>
           </FadeUp>
 
