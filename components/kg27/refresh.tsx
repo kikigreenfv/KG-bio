@@ -47,7 +47,7 @@ const styles = `
 
   .kg .hero { padding: 2rem 0 0; position: relative; }
   .kg .hero-issue {
-    font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 400; letter-spacing: 0.15em;
+    font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 400; letter-spacing: 0.15em;
     text-transform: uppercase; color: ${accent}; margin-bottom: 2rem; display: flex; align-items: center; gap: 1rem;
   }
   .kg .hero-issue::after { content: ''; flex: 1; height: 1px; background: ${stone}; }
@@ -56,16 +56,16 @@ const styles = `
     color: ${ink}; line-height: 0.9; margin-bottom: 4rem; letter-spacing: -0.03em;
   }
   .kg .hero-role {
-    font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.2em;
+    font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.2em;
     text-transform: uppercase; color: ${accent}; margin-bottom: 2rem; padding-left: 0.1em;
   }
-  .kg .hero-thesis { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; line-height: 1.75; color: ${ink}; font-weight: 400; }
+  .kg .hero-thesis { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; line-height: 1.75; color: ${ink}; font-weight: 400; }
   .kg .hero-thesis + .hero-thesis { margin-top: 1.75rem; }
   .kg .hero-thesis em { font-style: italic; font-weight: 300; }
 
   .kg .pull-quote { margin: 2.5rem 0; padding: 2rem 0; border-top: 1px solid ${stone}; border-bottom: 1px solid ${stone}; text-align: center; }
   .kg .pull-quote-text {
-    font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; font-style: italic;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 300; font-style: italic;
     color: ${ink}; line-height: 1.4; max-width: 540px; margin: 0 auto; text-wrap: balance;
   }
   .kg .pull-quote-attr {
@@ -74,8 +74,8 @@ const styles = `
   }
 
   .kg .section-header { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 2rem; margin-top: 5rem; scroll-margin-top: 2rem; }
-  .kg .section-number { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: ${accent}; width: 2rem; flex-shrink: 0; }
-  .kg .section-title { font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: ${ink}; }
+  .kg .section-number { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 600; color: ${accent}; width: 2rem; flex-shrink: 0; }
+  .kg .section-title { font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: ${ink}; }
   .kg .section-line { flex: 1; height: 1px; background: ${stone}; }
 
   /* BELIEFS */
@@ -83,10 +83,10 @@ const styles = `
   .kg .belief:first-child { padding-top: 0; }
   .kg .belief:last-child { border-bottom: none; }
   .kg .belief-label, .kg .credential-label, .kg .prompt-label, .kg .kind-label {
-    font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 400; letter-spacing: 0.08em;
+    font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 400; letter-spacing: 0.08em;
     text-transform: uppercase; color: ${accent};
   }
-  .kg .belief-text { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 300; line-height: 1.35; color: ${ink}; text-wrap: pretty; }
+  .kg .belief-text { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 300; line-height: 1.35; color: ${ink}; text-wrap: pretty; }
   .kg .belief-text em { font-style: italic; }
   .kg .belief-coda { display: block; margin-top: 0.5rem; font-size: 1.2rem; line-height: 1.6; font-weight: 400; }
 
@@ -94,7 +94,7 @@ const styles = `
   .kg .credentials-grid { display: flex; flex-direction: column; gap: 1.75rem; }
   .kg .credential-item { display: grid; grid-template-columns: 100px 1fr; gap: 2rem; }
   .kg .credential-label { padding-top: 0.25rem; }
-  .kg .credential-value { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; line-height: 1.7; color: ${ink}; font-weight: 400; }
+  .kg .credential-value { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; line-height: 1.7; color: ${ink}; font-weight: 400; }
   .kg .credential-value strong { font-weight: 500; }
   .kg .company-list { list-style: none; display: flex; flex-wrap: wrap; }
   .kg .company-list li:not(:last-child)::after { content: '\\00b7'; margin: 0 0.55rem; color: ${accent}; }
@@ -123,13 +123,13 @@ const styles = `
   .kg .feature-media { display: block; aspect-ratio: 1080 / 1250; overflow: hidden; background: ${stone}; }
   .kg .feature-media video, .kg .feature-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .kg .feature-meta { display: flex; gap: 1rem; align-items: baseline; margin-bottom: 1rem; }
-  .kg .feature-credit { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1rem; color: ${charcoal}; }
-  .kg .feature-title { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-weight: 300; line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 1.25rem; }
+  .kg .feature-credit { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.2rem; color: ${charcoal}; }
+  .kg .feature-title { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 300; line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 1.25rem; }
   .kg .feature-title em { font-style: italic; }
-  .kg .feature-body { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; line-height: 1.7; margin-bottom: 1.75rem; }
+  .kg .feature-body { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; line-height: 1.7; margin-bottom: 1.75rem; }
   .kg .exploration { display: grid; grid-template-columns: 140px 1fr; gap: 2rem; padding: 2rem 0 0; align-items: baseline; }
-  .kg .exploration-title { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; margin-bottom: 0.5rem; }
-  .kg .exploration-body { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; line-height: 1.7; font-style: italic; font-weight: 300; }
+  .kg .exploration-title { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 500; margin-bottom: 0.5rem; }
+  .kg .exploration-body { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; line-height: 1.7; font-style: italic; font-weight: 300; }
   .kg .question-list { list-style: none; margin-top: 1rem; }
   .kg .question-list li { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; line-height: 1.6; padding: 0.75rem 0; border-top: 1px solid ${stone}; }
 
@@ -150,7 +150,7 @@ const styles = `
   .kg .photo-headline {
     position: absolute; bottom: 0; left: 0; right: 0; padding: 1.25rem;
     background: linear-gradient(to top, rgba(10,10,10,0.85) 0%, rgba(10,10,10,0) 100%);
-    font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 500; letter-spacing: 0.1em;
+    font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em;
     text-transform: uppercase; color: ${lightGray}; opacity: 0; transform: translateY(8px);
     transition: opacity 0.4s ease, transform 0.4s ease;
   }
@@ -158,16 +158,16 @@ const styles = `
   .kg .photo-block:focus-visible { outline: 2px solid ${accent}; outline-offset: 2px; }
 
   /* REVIEW */
-  .kg .verify { display: block; margin-top: 0.5rem; border-left: 1px solid ${accent}; padding-left: 0.75rem; font-family: 'Inter', sans-serif; font-size: 0.75rem; line-height: 1.6; color: ${accent}; font-style: normal; font-weight: 400; letter-spacing: 0; text-transform: none; }
+  .kg .verify { display: block; margin-top: 0.5rem; border-left: 1px solid ${accent}; padding-left: 0.75rem; font-family: 'Inter', sans-serif; font-size: 0.68rem; line-height: 1.6; color: ${accent}; font-style: normal; font-weight: 400; letter-spacing: 0; text-transform: none; }
   .kg .verify b { font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; margin-right: 0.4rem; }
-  .kg .added { font-family: 'Inter', sans-serif; font-size: 0.6rem; letter-spacing: 0.08em; color: ${charcoal}; margin-left: 0.5rem; text-transform: lowercase; }
-  .kg .review-list { list-style: none; font-family: 'Inter', sans-serif; font-size: 0.8rem; line-height: 1.6; }
+  .kg .added { font-family: 'Inter', sans-serif; font-size: 0.68rem; letter-spacing: 0.08em; color: ${charcoal}; margin-left: 0.5rem; text-transform: lowercase; }
+  .kg .review-list { list-style: none; font-family: 'Inter', sans-serif; font-size: 0.68rem; line-height: 1.6; }
   .kg .review-list li { display: grid; grid-template-columns: 2rem 160px 1fr; gap: 1rem; padding: 0.75rem 0; border-bottom: 1px solid ${stone}; }
 
   /* COLOPHON */
   .kg .colophon { margin-top: 6rem; padding-top: 3rem; border-top: 1px solid ${stone}; text-align: center; }
-  .kg .colophon-mark { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; color: ${charcoal}; margin-bottom: 1.5rem; }
-  .kg .colophon-text { font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: ${accent}; }
+  .kg .colophon-mark { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 300; color: ${charcoal}; margin-bottom: 1.5rem; }
+  .kg .colophon-text { font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: ${accent}; }
 
   .kg .fade-up { opacity: 0; transform: translateY(32px); transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
   .kg .fade-up.visible { opacity: 1; transform: translateY(0); }
@@ -178,7 +178,6 @@ const styles = `
   @media (max-width: 640px) {
     .kg .content { padding: 0 1.5rem 6rem; }
     .kg .credential-item, .kg .prompt-row, .kg .belief, .kg .exploration { grid-template-columns: 1fr; gap: 0.5rem; }
-    .kg .belief-text { font-size: 1.4rem; }
     .kg .prompts-wrapper { margin: 2rem -1.5rem 0; padding: 2rem 1.5rem 1.5rem; }
     .kg .feature { margin: 0 -1.5rem; padding: 2rem 1.5rem; grid-template-columns: 1fr; gap: 1.75rem; }
     .kg .feature-media { max-width: 280px; }
