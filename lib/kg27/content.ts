@@ -147,21 +147,7 @@ export const featuredExploration: Exploration = {
   },
 }
 
-export const explorations: Exploration[] = [
-  {
-    kind: "Questions",
-    title: "Questions I\u2019m sitting with",
-    body: "Asked in the opening of A Future Worth Building, and still open.",
-    source: "From the project\u2019s introduction",
-    items: [
-      "What will become of art and creativity?",
-      "Will we feel more connected to one another or more alone?",
-      "Beyond greater convenience and productivity, what would it mean to live a richer human life?",
-    ],
-    verify:
-      "These questions are quoted from the A Future Worth Building introduction as a placeholder. Replace with the questions you most want to feature.",
-  },
-]
+export const explorations: Exploration[] = []
 
 export type Appearance = Verifiable & {
   outlet: string
