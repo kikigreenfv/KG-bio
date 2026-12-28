@@ -3,12 +3,10 @@
 import { useEffect, useRef } from "react"
 import {
   appearances,
-  beliefs,
   collectFlags,
   companies,
   explorations,
   featuredExploration,
-  finalBelief,
   links,
   opening,
   personal,
@@ -119,7 +117,7 @@ const styles = `
   .kg .commitment em { font-style: italic; }
 
   /* EXPLORING */
-  .kg .feature { background: ${warmGray}; margin: 0 -2.5rem; padding: 2.5rem; display: grid; grid-template-columns: 240px 1fr; gap: 2.5rem; align-items: start; }
+  .kg .feature { background: ${warmGray}; margin: 0 -2.5rem 2.5rem; padding: 2.5rem; display: grid; grid-template-columns: 240px 1fr; gap: 2.5rem; align-items: start; }
   .kg .feature-media { display: block; aspect-ratio: 1080 / 1250; overflow: hidden; background: ${stone}; }
   .kg .feature-media video, .kg .feature-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .kg .feature-meta { display: flex; gap: 1rem; align-items: baseline; margin-bottom: 1rem; }
@@ -179,7 +177,7 @@ const styles = `
     .kg .content { padding: 0 1.5rem 6rem; }
     .kg .credential-item, .kg .prompt-row, .kg .belief, .kg .exploration { grid-template-columns: 1fr; gap: 0.5rem; }
     .kg .prompts-wrapper { margin: 2rem -1.5rem 0; padding: 2rem 1.5rem 1.5rem; }
-    .kg .feature { margin: 0 -1.5rem; padding: 2rem 1.5rem; grid-template-columns: 1fr; gap: 1.75rem; }
+    .kg .feature { margin: 0 -1.5rem 2rem; padding: 2rem 1.5rem; grid-template-columns: 1fr; gap: 1.75rem; }
     .kg .feature-media { max-width: 280px; }
     .kg .photo-grid { margin: 0 -1.5rem; grid-template-columns: repeat(2, 1fr); }
     .kg .photo-headline { opacity: 1; transform: none; }
@@ -283,32 +281,9 @@ export function Refresh({ review }: { review: boolean }) {
             </FadeUp>
           </section>
 
-          <section aria-labelledby="believe-title">
-            <FadeUp>
-              <SectionHeader id="believe" number="01" title="What I Believe" />
-              <div>
-                {beliefs.map((b) => (
-                  <div key={b.theme} className="belief">
-                    <span className="belief-label">{b.theme}</span>
-                    <p className="belief-text">
-                      {b.before}
-                      <em>{b.emphasis}</em>
-                      {b.after}
-                      {b.coda && <span className="belief-coda">{b.coda}</span>}
-                    </p>
-                  </div>
-                ))}
-              </div>
-              <div className="pull-quote">
-                <p className="pull-quote-text">{finalBelief.text}</p>
-                <div className="pull-quote-attr">{finalBelief.theme}</div>
-              </div>
-            </FadeUp>
-          </section>
-
           <section aria-labelledby="work-title">
             <FadeUp>
-              <SectionHeader id="work" number="02" title="Track Record" />
+              <SectionHeader id="work" number="01" title="Track Record" />
               <div className="credentials-grid">
                 {trackRecord.map((t) => (
                   <div key={t.label} className="credential-item">
@@ -347,7 +322,7 @@ export function Refresh({ review }: { review: boolean }) {
 
           <section aria-labelledby="show-up-title">
             <FadeUp>
-              <SectionHeader id="show-up" number="03" title="How I Show Up" />
+              <SectionHeader id="show-up" number="02" title="How I Show Up" />
               <div className="commitment">
                 <p>
                   {showUp.lead} {showUp.leadRest}
@@ -360,10 +335,10 @@ export function Refresh({ review }: { review: boolean }) {
             </FadeUp>
           </section>
 
-          <section aria-labelledby="exploring-title">
+          <section aria-labelledby="conversations-title">
             <FadeUp>
-              <SectionHeader id="exploring" number="04" title="Things I'm Exploring" />
-              <article className="feature">
+              <SectionHeader id="conversations" number="03" title="Writing & Conversations" />
+              <article className="feature" id="exploring">
                 {featuredExploration.media && featuredExploration.href && (
                   <a
                     href={featuredExploration.href}
@@ -420,12 +395,7 @@ export function Refresh({ review }: { review: boolean }) {
                   </div>
                 </div>
               ))}
-            </FadeUp>
-          </section>
 
-          <section aria-labelledby="conversations-title">
-            <FadeUp>
-              <SectionHeader id="conversations" number="05" title="Writing & Conversations" />
               <div className="photo-grid">
                 {gridItems.map((a) =>
                   a.href ? (
@@ -458,7 +428,7 @@ export function Refresh({ review }: { review: boolean }) {
 
           <section aria-labelledby="short-story-title">
             <FadeUp>
-              <SectionHeader id="short-story" number="06" title="The Short Story" />
+              <SectionHeader id="short-story" number="04" title="The Short Story" />
               <dl className="prompts-wrapper">
                 {prompts.map(({ label, answer, added }) => (
                   <div key={label} className="prompt-row">
@@ -475,7 +445,7 @@ export function Refresh({ review }: { review: boolean }) {
 
           <section aria-labelledby="also-title">
             <FadeUp>
-              <SectionHeader id="also" number="07" title="Also" />
+              <SectionHeader id="also" number="05" title="Also" />
               <div className="personal">
                 {personal.map((p) => (
                   <p key={p.text}>{p.text}</p>

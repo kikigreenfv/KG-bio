@@ -251,10 +251,8 @@ export const links = [
 ]
 
 export const sections = [
-  { id: "believe", label: "Beliefs" },
   { id: "work", label: "Work" },
   { id: "show-up", label: "Showing up" },
-  { id: "exploring", label: "Exploring" },
   { id: "conversations", label: "Writing" },
   { id: "short-story", label: "Short story" },
 ]
@@ -263,7 +261,6 @@ export const generalNotes: string[] = [
   "New connective copy written for this draft: the Work intro sentence, the portfolio note (\u201Cone through line\u201D), the Exploring intro, and small section asides. Edit freely.",
   "\u201CTwo seriously awesome kids\u201D and other Also lines are carried over unchanged.",
   "Page metadata on the current site still says \u201C10+ years, $3B raised, Midas List \u2014 10 consecutive.\u201D Update it alongside the track record once confirmed.",
-  "The \u201CFewer things, better.\u201D line appears as both a belief and a Short Story entry, as requested. Keep or drop the echo.",
 ]
 
 export function collectFlags() {
