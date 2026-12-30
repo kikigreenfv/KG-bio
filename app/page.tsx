@@ -438,7 +438,7 @@ export default function Bio() {
             </FadeUp>
             <FadeUp delay={250}>
               <p className="hero-thesis">
-                Right now, we are living through the greatest technological transformation in a century — one that is reshaping the very foundations of how the world works. The technology, the applications, the behaviors being formed today will not just shape but <em>fundamentally redefine</em> how we learn, how we create, how we connect, how we work, how we heal, how we move through a day and through a life. Building today is a generational opportunity to play a role in creation and I am here for it.
+                We are living through the greatest technological transformation in a century — one that is reshaping the very foundations of how the world works. The technology, the applications, the behaviors being formed today will not just shape but <em>fundamentally redefine</em> how we learn, how we create, how we connect, how we work, how we heal, how we move through a day and through a life. Building today is a generational opportunity to play a role in creation and I am here for it.
               </p>
               <p className="hero-thesis" style={{marginTop: '1.75rem'}}>
                 I've spent my career reading where technology and behavior intersect before the market does — identifying where new capabilities meet real human needs. In this fast-moving AI moment, the questions of who it serves and why it matters are more important than ever. Technology itself is raw. Its impact is determined by how it's shaped, received, and used. I stand in the space between technology and the human.
