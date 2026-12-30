@@ -3,8 +3,8 @@
 import { useEffect, useRef } from "react";
 
 const ink = "#111111"; // Deep ink - primary text
-const lightGray = "#EFE9E1"; // Warm sand - main background
-const warmGray = "#E6DED3"; // Deeper sand - secondary backgrounds
+const lightGray = "#F5F1EC"; // Warm sand - main background
+const warmGray = "#EFEAE2"; // Deeper sand - secondary backgrounds
 const accent = "#301111"; // Forerunner burgundy accent for headers
 const stone = "#D9D0C4"; // Warm stone - borders, dividers
 const charcoal = "#1A1A1A"; // Dark charcoal - secondary text
@@ -25,7 +25,7 @@ const styles = `
     background-size: 200px 200px;
   }
 
-  .content { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; padding: 0 2rem 8rem; }
+  .content { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 0 2rem 8rem; }
 
   /* MASTHEAD */
   .masthead {
@@ -426,7 +426,7 @@ export default function Bio() {
           {/* MASTHEAD */}
           <div className="masthead">
             <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/KG%20favicon-GcLh4RDcGMtTd2rkWeIugN8M4t83KN.jpg" alt="KG" className="masthead-logo" />
-            <div className="masthead-date">2026</div>
+            <div className="masthead-date">2027</div>
           </div>
 
           {/* HERO */}
@@ -438,7 +438,7 @@ export default function Bio() {
             </FadeUp>
             <FadeUp delay={250}>
               <p className="hero-thesis">
-                Right now, we are living through the greatest technological transformation in a century — one that is reshaping the very foundations of how the world works. The technology, the applications, the behaviors being formed today will not just shape but <em>fundamentally redefine</em> how we learn, how we create, how we connect, how we work, how we heal, how we move through a day and through a life. Building today is a generational opportunity to play a role in creation and I am here for it.
+                We are living through the greatest technological transformation in a century — one that is reshaping the very foundations of how the world works. The technology, the applications, the behaviors being formed today will not just shape but <em>fundamentally redefine</em> how we learn, how we create, how we connect, how we work, how we heal, how we move through a day and through a life. Building today is a generational opportunity to play a role in creation and I am here for it.
               </p>
               <p className="hero-thesis" style={{marginTop: '1.75rem'}}>
                 I've spent my career reading where technology and behavior intersect before the market does — identifying where new capabilities meet real human needs. In this fast-moving AI moment, the questions of who it serves and why it matters are more important than ever. Technology itself is raw. Its impact is determined by how it's shaped, received, and used. I stand in the space between technology and the human.
