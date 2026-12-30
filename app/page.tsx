@@ -3,8 +3,8 @@
 import { useEffect, useRef } from "react";
 
 const ink = "#111111"; // Deep ink - primary text
-const lightGray = "#EFE9E1"; // Warm sand - main background
-const warmGray = "#E6DED3"; // Deeper sand - secondary backgrounds
+const lightGray = "#F5F1EC"; // Warm sand - main background
+const warmGray = "#EFEAE2"; // Deeper sand - secondary backgrounds
 const accent = "#301111"; // Forerunner burgundy accent for headers
 const stone = "#D9D0C4"; // Warm stone - borders, dividers
 const charcoal = "#1A1A1A"; // Dark charcoal - secondary text
@@ -25,7 +25,7 @@ const styles = `
     background-size: 200px 200px;
   }
 
-  .content { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; padding: 0 2rem 8rem; }
+  .content { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 0 2rem 8rem; }
 
   /* MASTHEAD */
   .masthead {
