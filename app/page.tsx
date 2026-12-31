@@ -3,10 +3,10 @@
 import { useEffect, useRef } from "react";
 
 const ink = "#111111"; // Deep ink - primary text
-const lightGray = "#F5F1EC"; // Warm sand - main background
-const warmGray = "#EFEAE2"; // Deeper sand - secondary backgrounds
+const lightGray = "#F3F2FA"; // Soft lavender - main background
+const warmGray = "#E8E6F5"; // Deeper lavender - secondary backgrounds
 const accent = "#301111"; // Forerunner burgundy accent for headers
-const stone = "#D9D0C4"; // Warm stone - borders, dividers
+const stone = "#D4D1EA"; // Periwinkle stone - borders, dividers
 const charcoal = "#1A1A1A"; // Dark charcoal - secondary text
 
 const styles = `
