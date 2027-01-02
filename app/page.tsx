@@ -540,7 +540,7 @@ export default function Bio() {
                 <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Y%20Combinator%20interview%20with%20Gary%20Tan-VlHkarDHJPMEzTESejGP0qZth3EQxg.png" alt="Y Combinator Interview" />
                 <div className="photo-headline">YC: conversation with Gary Tan</div>
               </a>
-              <a href="https://fortune.com/videos/watch/brainstorm-tech-2024%3A-winning-with-consumers-in-ai/89fcd760-16f0-4edb-ad91-bcba8124b552" target="_blank" rel="noopener noreferrer" className="photo-block" style={{cursor: 'pointer'}}>
+              <a href="https://www.forerunnerventures.com/perspectives/winning-with-consumers-in-ai" target="_blank" rel="noopener noreferrer" className="photo-block" style={{cursor: 'pointer'}}>
                 <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/fortune%20brainstorm%20tech%20-uFkeHpD0pBcOcDVWJmnxPArz6iTCk2.png" alt="Fortune Brainstorm Tech" />
                 <div className="photo-headline">Fortune Brainstorm Tech</div>
               </a>
