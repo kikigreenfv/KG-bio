@@ -25,7 +25,7 @@ const styles = `
     background-size: 200px 200px;
   }
 
-  .content { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 0 2rem 8rem; }
+  .content { position: relative; z-index: 1; max-width: 1000px; margin: 0 auto; padding: 0 2rem 8rem; }
 
   /* MASTHEAD */
   .masthead {
